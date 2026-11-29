@@ -1,0 +1,13 @@
+platform,model,mae,rmse,mape_pct,source
+Patreon,SARIMA,4.36,5.22,4.93,Original team report Table 9
+Patreon,VAR,4.82,5.65,5.38,Original team report Table 9
+Patreon,Naive,5.15,5.94,5.76,Original team report Table 9
+Patreon,Seasonal naive,8.31,9.39,9.37,Original team report Table 9
+Substack,SARIMA,12.08,13.14,23.96,Original team report Table 9
+Substack,VAR,12.10,13.20,23.96,Original team report Table 9
+Substack,Naive,14.42,15.53,28.64,Original team report Table 9
+Substack,Seasonal naive,30.65,31.11,63.18,Original team report Table 9
+Kajabi,SARIMA,1.19,1.45,22.18,Original team report Table 9
+Kajabi,VAR,1.40,1.72,26.51,Original team report Table 9
+Kajabi,Naive,0.92,1.30,18.17,Original team report Table 9
+Kajabi,Seasonal naive,1.50,1.77,23.22,Original team report Table 9
